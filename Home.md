@@ -1,7 +1,7 @@
 
 
 
-Install in Ubuntu,please, follows this steps:
+Install in Ubuntu,please, follows this steps::
   
   $ chmod 777 configure
   $ ./configure (first try ./configure --help)
